@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="290" viewBox="0 0 860 290" role="img" aria-labelledby="title description">
+  <title id="title">Sweep-It Linux terminal demo</title>
+  <desc id="description">Preview a PDF organization run in a Linux shell and see an excluded file summarized.</desc>
+  <defs>
+    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17233A"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E90C4"/>
+      <stop offset="1" stop-color="#92F507"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="858" height="288" rx="14" fill="url(#window)" stroke="#9A9C9A" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M1 57h858" stroke="#9A9C9A" stroke-opacity=".25"/>
+  <rect x="20" y="17" width="24" height="24" rx="5" fill="#1E90C4" fill-opacity=".25" stroke="#1E90C4" stroke-opacity=".7"/>
+  <path d="m27 23 5 6-5 6m9 0h5" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="58" y="34" fill="#DCE6F2" font-family="DejaVu Sans, Arial, sans-serif" font-size="13">Terminal - bash</text>
+  <path d="M810 23h18m-9-9v18" stroke="#9A9C9A" stroke-opacity=".7" stroke-width="1.5" transform="rotate(45 819 23)"/>
+  <rect x="28" y="76" width="4" height="174" rx="2" fill="url(#accent)"/>
+  <g font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13">
+    <text x="52" y="98">
+      <tspan fill="#92F507">alexgamingdev@linux</tspan><tspan fill="#9A9C9A">:</tspan><tspan fill="#1E90C4">~/Downloads/demo</tspan><tspan fill="#FFFFFF">$ sweep-it --only .pdf --exclude private-* --dry-run</tspan>
+    </text>
+    <text x="52" y="125" fill="#1E90C4">◆ sweep-it v1.2.0 · ~/Downloads/demo</text>
+    <text x="52" y="152" fill="#E9C46A">│ Preview only; no files were changed.</text>
+    <text x="52" y="179" fill="#92F507">│ · Documents → 1 file</text>
+    <text x="52" y="206" fill="#E9C46A">│ · Skipped → 1 file (matched --exclude)</text>
+    <text x="52" y="233" fill="#9A9C9A">└ Preview complete in 3ms</text>
+  </g>
+</svg>

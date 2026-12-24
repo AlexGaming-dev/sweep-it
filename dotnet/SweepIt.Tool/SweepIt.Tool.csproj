@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>sweep-it</ToolCommandName>
+    <PackageId>alexgamingdev.SweepIt</PackageId>
+    <Version>1.2.0</Version>
+    <Authors>Alexander Dennhoven (alexgamingdev)</Authors>
+    <Description>Organize files by type with filters, configuration, and safe undo.</Description>
+    <PackageTags>file-organizer;cleanup;file-management;cli;developer-tools;alexgamingdev</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://alexgaming.is-a.dev</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/AlexGaming-dev/sweep-it</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="\" />
+    <None Include="../../DOCUMENTATION.md" Pack="true" PackagePath="\" />
+    <None Include="../../CHANGELOG.md" Pack="true" PackagePath="\" />
+    <None Include="../../CONTRIBUTING.md" Pack="true" PackagePath="\" />
+    <None Include="../../SECURITY.md" Pack="true" PackagePath="\" />
+    <None Include="../../CODE_OF_CONDUCT.md" Pack="true" PackagePath="\" />
+    <None Include="../../assets/readme-banner.svg" Pack="true" PackagePath="assets/" />
+    <None Include="../../assets/demo.svg" Pack="true" PackagePath="assets/" />
+    <None Include="../../assets/divider.svg" Pack="true" PackagePath="assets/" />
+  </ItemGroup>
+</Project>

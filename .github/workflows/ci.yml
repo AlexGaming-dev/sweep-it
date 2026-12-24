@@ -15,5 +15,10 @@ jobs:
       uses: actions/setup-node@v4
       with:
         node-version: '20'
-    - run: npm install
+    - name: Use .NET
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: '8.x'
+    - run: npm ci
     - run: npm test
+    - run: dotnet pack dotnet/SweepIt.Tool/SweepIt.Tool.csproj --configuration Release
