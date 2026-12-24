@@ -1,19 +1,47 @@
 {
   "name": "@alexgamingdev/sweep-it",
-  "version": "1.0.3",
-  "description": "Professional CLI tool to organize cluttered directories.",
+  "version": "1.2.0",
+  "description": "Organize files by type with filters, configuration, and safe undo.",
   "main": "bin/index.js",
+  "files": [
+    "bin/",
+    "assets/readme-banner.svg",
+    "assets/demo.svg",
+    "assets/divider.svg",
+    "README.md",
+    "DOCUMENTATION.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "CODE_OF_CONDUCT.md",
+    "LICENSE"
+  ],
   "bin": {
     "sweep-it": "bin/index.js"
   },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "file-organizer",
+    "cleanup",
+    "file-management",
+    "cli",
+    "developer-tools",
+    "alexgamingdev"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AlexGaming-dev/sweep-it.git"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 0"
+    "test": "node --test",
+    "postinstall": "node bin/postinstall.js"
   },
-  "author": "Alex Gaming Studio",
+  "author": "Alexander Dennhoven (alexgamingdev)",
   "license": "MIT",
   "dependencies": {
     "fs-extra": "^11.1.0"
@@ -21,5 +49,5 @@
   "bugs": {
     "url": "https://github.com/AlexGaming-dev/sweep-it/issues"
   },
-  "homepage": "https://alexgaming.is-a.dev/projects/redirect/sweep-it/"
+  "homepage": "https://alexgaming.is-a.dev"
 }
