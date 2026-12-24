@@ -19,6 +19,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20'
+          registry-url: https://registry.npmjs.org
 
       - name: Enable npm Trusted Publishing
         run: npm install --global npm@11.5.1
@@ -37,8 +38,13 @@ jobs:
       - name: Pack NuGet tool
         run: dotnet pack dotnet/SweepIt.Tool/SweepIt.Tool.csproj --configuration Release --output ./artifacts
 
+      - name: Remove token auth for npm Trusted Publishing
+        run: npm config delete //registry.npmjs.org/:_authToken
+
       - name: Publish npm package to npmjs.org
-        run: npm publish --provenance --access public
+        run: npm publish --provenance --access public --registry=https://registry.npmjs.org
+        env:
+          NODE_AUTH_TOKEN: ''
 
       - name: Set up GitHub Packages npm registry
         uses: actions/setup-node@v4
