@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Sweep-It"
+authors:
+  - family-names: Dennhoven
+    given-names: Alexander
+    orcid: "https://orcid.org/0009-0002-8522-6529"
+repository-code: "https://github.com/AlexGaming-dev/sweep-it"
+url: "https://alexgaming.is-a.dev"
+license: MIT
